@@ -1,0 +1,46 @@
+    {
+        "project": "one-weeding",
+        "description": "one weeding adalah web undangan online berbasis web untuk acara pernikahan. user bisa membuat undangan online dan membagikannya ke orang lain. user juga bisa melihat siapa saja yang sudah melihat undangan dan siapa saja yang sudah RSVP. mvp dari fitur ini adalah. membuat undangan online dan membagikannya ke orang lain. dengan fitur seperti foto kedua mempelai, quote dari kedua mempelai, ucapan terima kasih dari kedua mempelai, link google maps untuk lokasi acara, link untuk RSVP, countdown timer, dan tombol untuk membagikan undangan ke media sosial.",
+        "last_updated": "2026-06-22",
+        "rules": {
+            "single_active_feature": true,
+            "passing_requires_evidence": true,
+            "do_not_skip_verification": true
+        },
+        "architecture": "Monolith Modular, SOLID, Clean architecture",
+        "tech_stack": {
+            "framework": "Next.js 16.2.9 (App Router)",
+            "language": "TypeScript",
+            "styling": "Tailwind CSS 4 + Vanilla CSS",
+            "design_system": "Gothic Modern (DESIGN.md)",
+            "fonts": ["UnifrakturMaguntia", "Inter", "JetBrains Mono"]
+        },
+        "status_legend": {
+            "not_started": "Work has not begun.",
+            "in_progress": "The feature is the current active task.",
+            "blocked": "Work cannot continue until a documented blocker is resolved.",
+            "passing": "Required verification has passed and evidence is recorded."
+        },
+        "features": [
+            {
+                "id": "landing-page",
+                "priority": 1,
+                "area": "landing page",
+                "title": "Landing page",
+                "user_visible_behavior": "Landing page adalah halaman utama dari web undangan online berbasis web untuk acara pernikahan.",
+                "status": "in_progress",
+                "verification": [
+                    "Section Hero menampilkan website kita adalah undangan digital dengan background seperti wedding dan ada judul one weeding, sub judulnya adalah undangan pernikahan digital untuk masa depan yang indah",
+                    "Section list contoh undangan, tampilkan 4 contoh undangan dengan background wedding dan ada judul one weeding, sub judulnya adalah undangan pernikahan digital untuk masa depan yang indah, button buat undangan",
+                    "Section Hubungi kami, Logo whatsapp yang terhubung ke kontak admin one weeding",
+                    "Section Footer menampilkan logo one weeding, sub judulnya adalah undangan pernikahan digital untuk masa depan yang indah, copyright one weeding"
+                ],
+                "evidence": [
+                    "Next.js build passed (next build) — 4/4 static pages generated",
+                    "All 4 sections implemented: HeroSection, ExamplesSection, ContactSection, Footer",
+                    "Gothic Modern design system applied via globals.css"
+                ],
+                "notes": "Setup complete. All sections scaffolded with Gothic Modern design. Needs visual verification via npm run dev."
+            }
+        ]
+    }
